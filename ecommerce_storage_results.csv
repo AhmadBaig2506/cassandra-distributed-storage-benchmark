@@ -1,0 +1,7 @@
+Replication_Factor,Node,Live_Storage_Bytes,Total_Storage_Bytes,Estimated_Partitions,SSTable_Count,Compression_Ratio
+1,cassandra-node1,14934133,14934133,53306,3,0.3502423274
+1,cassandra-node2,14517701,14517701,51432,2,0.3473904800
+1,cassandra-node3,16499275,16499275,56863,3,0.3485197698
+3,cassandra-node1,45573797,45573797,163063,2,0.3478613699
+3,cassandra-node2,45806551,45806551,163063,3,0.3484464333
+3,cassandra-node3,45557382,45557382,163063,2,0.3478496666
