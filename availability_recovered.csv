@@ -1,0 +1,5 @@
+Cluster_State,Keyspace,Consistency,Total_Requests,Successful,Failed,Success_Rate_Percent,Average_Successful_Read_Latency_ms,Total_Time_Seconds,Successful_Reads_Per_Second,Errors
+recovered,experiment_rf1,ONE,1000,1000,0,100.0,15.52078330470249,15.524110400117934,64.41592943015937,{}
+recovered,experiment_rf3,ONE,1000,1000,0,100.0,15.559333900921047,15.562277999939397,64.25794475615294,{}
+recovered,experiment_rf3,QUORUM,1000,1000,0,100.0,15.511884800624102,15.515306900022551,64.4524795058064,{}
+recovered,experiment_rf3,ALL,1000,1000,0,100.0,15.530790902441368,15.534035600023344,64.37477200055453,{}

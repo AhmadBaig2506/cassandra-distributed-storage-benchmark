@@ -1,0 +1,52 @@
+services:
+  cassandra-node1:
+    image: cassandra:4.1.12
+    container_name: cassandra-node1
+    hostname: cassandra-node1
+    ports:
+      - "127.0.0.1:9042:9042"
+    environment:
+      CASSANDRA_CLUSTER_NAME: CloudProject
+      CASSANDRA_SEEDS: cassandra-node1
+      MAX_HEAP_SIZE: 2G
+      HEAP_NEWSIZE: 400M
+    volumes:
+      - cassandra-node1-data:/var/lib/cassandra
+    networks:
+      - cassandra-network
+
+  cassandra-node2:
+    image: cassandra:4.1.12
+    container_name: cassandra-node2
+    hostname: cassandra-node2
+    environment:
+      CASSANDRA_CLUSTER_NAME: CloudProject
+      CASSANDRA_SEEDS: cassandra-node1
+      MAX_HEAP_SIZE: 2G
+      HEAP_NEWSIZE: 400M
+    volumes:
+      - cassandra-node2-data:/var/lib/cassandra
+    networks:
+      - cassandra-network
+
+  cassandra-node3:
+    image: cassandra:4.1.12
+    container_name: cassandra-node3
+    hostname: cassandra-node3
+    environment:
+      CASSANDRA_CLUSTER_NAME: CloudProject
+      CASSANDRA_SEEDS: cassandra-node1
+      MAX_HEAP_SIZE: 2G
+      HEAP_NEWSIZE: 400M
+    volumes:
+      - cassandra-node3-data:/var/lib/cassandra
+    networks:
+      - cassandra-network
+
+networks:
+  cassandra-network:
+
+volumes:
+  cassandra-node1-data:
+  cassandra-node2-data:
+  cassandra-node3-data:

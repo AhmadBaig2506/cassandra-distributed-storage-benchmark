@@ -1,0 +1,5 @@
+Cluster_State,Keyspace,Consistency,Total_Requests,Successful,Failed,Success_Rate_Percent,Average_Successful_Read_Latency_ms,Total_Time_Seconds,Successful_Reads_Per_Second,Errors
+failure,experiment_rf1,ONE,1000,748,252,74.8,15.624269916561436,15.5306605999358,48.16279353906504,{'NoHostAvailable': 252}
+failure,experiment_rf3,ONE,1000,1000,0,100.0,15.526092901825905,15.529054500162601,64.39542085382784,{}
+failure,experiment_rf3,QUORUM,1000,1000,0,100.0,15.529750797664747,15.532530900090933,64.38100824857497,{}
+failure,experiment_rf3,ALL,1000,0,1000,0.0,,15.553602600004524,0.0,{'NoHostAvailable': 1000}

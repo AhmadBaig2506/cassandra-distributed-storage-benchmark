@@ -1,0 +1,3 @@
+Keyspace,Target_Records,Inserted_Records,Skipped_Records,Write_Time_Seconds,Total_Import_Time_Seconds,Write_Throughput,Import_Throughput
+ecommerce_rf1,100000,100000,0,16.34783620061353,17.284663900034502,6117.017492275035,5785.475527805917
+ecommerce_rf3,100000,100000,0,16.489886299939826,17.405839400133118,6064.3231967199745,5745.198361374931
