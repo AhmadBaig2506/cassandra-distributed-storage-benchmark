@@ -1,4 +1,4 @@
-\#Cassandra Distributed Storage Benchmark
+#Cassandra Distributed Storage Benchmark
 
 
 
