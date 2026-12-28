@@ -2,7 +2,7 @@
 
 
 
-\## Cloud Computing Final Project
+## Cloud Computing Final Project
 
 
 
@@ -14,47 +14,47 @@ This repository contains the Cassandra storage and performance evaluation portio
 
 
 
-\## Project Objectives
+## Project Objectives
 
 
 
-\- Deploy a three-node Apache Cassandra cluster using Docker.
+- Deploy a three-node Apache Cassandra cluster using Docker.
 
-\- Evaluate replication factors RF1 and RF3.
+- Evaluate replication factors RF1 and RF3.
 
-\- Measure database throughput and latency.
+- Measure database throughput and latency.
 
-\- Evaluate partition key cardinality and data distribution.
+- Evaluate partition key cardinality and data distribution.
 
-\- Analyze consistency levels and fault tolerance.
+- Analyze consistency levels and fault tolerance.
 
-\- Benchmark real-world e-commerce data ingestion.
+- Benchmark real-world e-commerce data ingestion.
 
-\- Integrate processed data from the Python and PySpark portion.
-
-
-
-\## Technologies
+- Integrate processed data from the Python and PySpark portion.
 
 
 
-\- Apache Cassandra 4.1.12
-
-\- Docker Desktop
-
-\- Docker Compose
-
-\- Python
-
-\- Cassandra Python Driver 3.30.1
-
-\- CQL
-
-\- REES46 E-commerce Dataset
+## Technologies
 
 
 
-\## Architecture
+- Apache Cassandra 4.1.12
+
+- Docker Desktop
+
+- Docker Compose
+
+- Python
+
+- Cassandra Python Driver 3.30.1
+
+- CQL
+
+- REES46 E-commerce Dataset
+
+
+
+## Architecture
 
 
 
@@ -66,7 +66,7 @@ All three nodes run on a single physical computer, simulating a distributed data
 
 
 
-\## Repository Files
+## Repository Files
 
 
 
@@ -94,19 +94,7 @@ All three nodes run on a single physical computer, simulating a distributed data
 
 
 
-\## Installation
-
-
-
-Install Docker Desktop, Python, and Git.
-
-
-
-Allocate sufficient memory to Docker Desktop. Approximately 12–16 GB is recommended.
-
-
-
-Clone the repository:
+## Clone the repository:
 
 
 
@@ -132,7 +120,7 @@ python -m pip install -r requirements.txt
 
 
 
-\## Start Cassandra
+## Start Cassandra
 
 
 
@@ -200,7 +188,7 @@ All three nodes must show UN (Up Normal).
 
 
 
-\## Initialize the Database
+## Initialize the Database
 
 
 
@@ -230,7 +218,7 @@ python test\_connection.py
 
 
 
-\## Experiment 1: Replication Performance
+## Experiment 1: Replication Performance
 
 
 
@@ -246,7 +234,7 @@ Evaluates write throughput and read performance for replication factors 1 and 3.
 
 
 
-\## Experiment 2: Fault Tolerance and Availability
+## Experiment 2: Fault Tolerance and Availability
 
 
 
@@ -294,7 +282,7 @@ Inspect availability.py for its command-line arguments before running.
 
 
 
-\## Experiment 3: Partition Cardinality
+## Experiment 3: Partition Cardinality
 
 
 
@@ -314,7 +302,7 @@ Metrics include write throughput, read throughput, latency, and data distributio
 
 
 
-\## Experiment 4: Real-World E-Commerce Data
+## Experiment 4: Real-World E-Commerce Data
 
 
 
@@ -362,7 +350,7 @@ Compare ingestion performance between RF1 and RF3.
 
 
 
-\## Python and PySpark Integration
+## Python and PySpark Integration
 
 
 
@@ -386,47 +374,47 @@ This demonstrates the complete data processing and distributed storage pipeline.
 
 
 
-\## Performance Metrics
+## Performance Metrics
 
 
 
-\- Execution time
+- Execution time
 
-\- Write throughput
+- Write throughput
 
-\- Read throughput
+- Read throughput
 
-\- Average read latency
+- Average read latency
 
-\- Request success rate
+- Request success rate
 
-\- Replication overhead
+- Replication overhead
 
-\- Partition distribution
+- Partition distribution
 
-\- Fault tolerance
-
-
-
-\## Experimental Guidelines
+- Fault tolerance
 
 
 
-\- Run experiments on the same physical hardware when possible.
-
-\- Do not run PySpark and Cassandra benchmarks simultaneously.
-
-\- Record CPU, RAM, operating system, and Docker resource allocation.
-
-\- Preserve original results separately from new measurements.
-
-\- Repeat experiments to evaluate performance variability.
-
-\- Ensure all three nodes are operational before healthy-cluster experiments.
+## Experimental Guidelines
 
 
 
-\## Stop the Cluster
+- Run experiments on the same physical hardware when possible.
+
+- Do not run PySpark and Cassandra benchmarks simultaneously.
+
+- Record CPU, RAM, operating system, and Docker resource allocation.
+
+- Preserve original results separately from new measurements.
+
+- Repeat experiments to evaluate performance variability.
+
+- Ensure all three nodes are operational before healthy-cluster experiments.
+
+
+
+## Stop the Cluster
 
 
 
@@ -442,7 +430,7 @@ Do not delete Docker volumes unless intentionally resetting the database.
 
 
 
-\## Limitations
+## Limitations
 
 
 
